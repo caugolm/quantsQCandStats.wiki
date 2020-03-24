@@ -45,7 +45,7 @@ outList <- list()
 outList <- getStats(df = filteredQuantsData, varOfInterest = "Phenotype"", covarOfInterest = "AgeAtMRI", otherCovarString = "", lut = labelnames, colorMat = colorPal, sigValue = .05, multipleCorrectionMethod = "none", outFileRoot = "thickness_Normal-bvFTD_AgeCovar", sep="_")))
 
 outList is a list object with 3 elements: 
-  [[1]] is the significant regions (sorted by t-stat)
-  [[2]] is the summary(lm(value ~ Phenotype + AgeAtMRI)) output for each label in Lausanne 125 
-  [[3]] is a (qualitative-use-only, for now at least) plot showing the data for each region in Lausanne 125 
+  "[[1]]" is the significant regions (sorted by t-stat)
+  "[[2]]" is the summary(lm(value ~ Phenotype + AgeAtMRI)) output for each label in Lausanne 125 
+  "[[3]]" is a (qualitative-use-only, for now at least) plot showing the data for each region in Lausanne 125 
 
