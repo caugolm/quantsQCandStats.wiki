@@ -42,7 +42,7 @@ names(colorPal) <- unique(filteredQuantsData$Phenotype ))
 labelnames <- read.csv("Lausanne_Scale125.csv")
 
 outList <- list()
-outList <- getStats(df = filteredQuantsData, varOfInterest = "Phenotype"", covarOfInterest = "AgeAtMRI", otherCovarString = "", lut = labelnames, colorMat = colorPal, sigValue = .05, multipleCorrectionMethod = "none", outFileRoot = "thickness_Normal-bvFTD_AgeCovar", sep="_")))
+outList <- getStats(df = filteredQuantsData, varOfInterest = "Phenotype", covarOfInterest = "AgeAtMRI", otherCovarString = "", lut = labelnames, colorMat = colorPal, sigValue = .05, multipleCorrectionMethod = "none", outFileRoot = "thickness_Normal-bvFTD_AgeCovar")
 
 outList is a list object with 3 elements: 
   the first is the significant regions (sorted by t-stat)
