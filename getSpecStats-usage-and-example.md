@@ -9,4 +9,4 @@ and instead of seeing the significant group ("Phenotype") effects, you'll see th
 Additionally, it allows for testing of interaction effects. So, if you wanted to look for regions where bvFTD was thinning more with age than controls, instead use:
 
 outList <- list() 
-outList <- getStats(df = filteredQuantsData, varOfInterest = "Phenotype", covarOfInterest = "AgeAtMRI", otherCovarString = "", **statsTermOfInterest = "PhenotypebvFTD:AgeAtMRI"**, lut = labelnames, colorMat = colorPal, sigValue = .05, multipleCorrectionMethod = "none", outFileRoot = "thickness_Normal-bvFTD_PhenoAgeInter")))
+outList <- getStats(df = filteredQuantsData, varOfInterest = "Phenotype", covarOfInterest = "AgeAtMRI", otherCovarString = "", **statsTermOfInterest = "PhenotypebvFTD:AgeAtMRI"**, lut = labelnames, colorMat = colorPal, sigValue = .05, multipleCorrectionMethod = "none", outFileRoot = "thickness_Normal-bvFTD_PhenoAgeInter")
